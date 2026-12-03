@@ -1,2 +1,2 @@
 def greeting():
-    return "Hello, world"
+    return "Hello from the test repository"
